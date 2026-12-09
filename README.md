@@ -5,7 +5,7 @@ Principal Full-Stack Engineer • Cloud Architect • AI Enthusiast
 </h3>
 
 <p align="center">
-With 12+ years of experience building enterprise applications, cloud-native platforms,
+Building enterprise applications, cloud-native platforms,
 distributed systems, and AI-powered products, I help transform complex business ideas
 into scalable, secure, and high-performance digital solutions.
 </p>
